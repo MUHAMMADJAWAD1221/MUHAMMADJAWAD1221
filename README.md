@@ -3,21 +3,19 @@
 
 **Email Me 👉 ✉️ muhammadjawadchandio@gmail.com for Collaboration / Projects or anything else 😊**
 
-	•	🔭 I’m currently working on: Flutter apps and improving UI/UX skills
-  
-	•	🌱 I’m currently learning: Flutter, backend basics, and software engineering concepts
-  
-	•	👯 I’m looking to collaborate on: Mobile app development projects (Flutter-based)
-  
-	•	🤔 I’m looking for help with: Backend integration and real-world project experience
-  
-	•	💬 Ask me about: Flutter, beginner development, and project ideas
-  
-	•	📫 How to reach me: muhammadjawadchandio@gmail.com
-  
-	•	😄 Pronouns: He/Him
-  
-	•	⚡ Fun fact I enjoy turning ideas into real mobile apps 🚀
+•  🌱 I’m currently learning: Java Enterprise Development, Spring Framework, Databases, Microservices, and Frontend Technologies
+
+• 👯 I’m looking to collaborate on: Open-source Java projects and scalable web applications
+
+• 🤔 I’m looking for help with: Software architecture, cloud deployment, and industry best practices
+
+• 💬 Ask me about: Java, Spring Boot, SQL, REST APIs, and Full Stack Development
+
+• 📫 How to reach me: [muhammadjawadchandio@gmail.com](mailto:muhammadjawadchandio@gmail.com)
+
+• 😄 Pronouns: He/Him
+
+• ⚡ Fun fact: I love turning complex business requirements into powerful web applications ☕🚀
   
   .        🫣 contriburions 
   
