@@ -1,5 +1,5 @@
 💫 Hi 👋, I’m **MUHAMMAD JAWAD** 
-**passionate Software Engineering student || Flutter Developer || Tech Enthusiast from Pakistan**
+**passionate Software Engineering student || Tech Enthusiast from Pakistan**
 
 **Email Me 👉 ✉️ muhammadjawadchandio@gmail.com for Collaboration / Projects or anything else 😊**
 
